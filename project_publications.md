@@ -1,8 +1,8 @@
 # Journal articles
 
-- Parolini, G. (under review) Green IT in Research Software Engineering. ECEASST. 
+- Parolini, G. (accepted) Green IT in Research Software Engineering. ECEASST. 
 
-- Parolini, G. (under review) A Sustainability Checklist for Data Policies. Bausteine Forschungsdatenmanagement. 
+- Parolini, G. (2026) A Sustainability Checklist for Data Policies. Bausteine Forschungsdatenmanagement. [https://doi.org/10.17192/bfdm.2026.2.9009](https://doi.org/10.17192/bfdm.2026.2.9009)
 
 - Parolini, G. (2026) Intellectual Property Rights, open science and open questions on research data: a biodiversity science perspective. Research Ideas and Outcomes 12: e184961. [https://doi.org/10.3897/rio.12.e184961](https://doi.org/10.3897/rio.12.e184961)
 
