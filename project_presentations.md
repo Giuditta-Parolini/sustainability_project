@@ -1,4 +1,10 @@
-# Conference talks/workshops
+# Conference talks/workshops/sessions
+
+- Parolini, G. (2026) Strengthening Resilience in Biodiversity Data Infrastructures: From Practice to Global Coordination. TDWG 2026 (Oslo, 21-25 September 2026). Session co-organiser. [https://www.tdwg.org/conferences/2026/program/sessions-list-by-type/#ds19](https://www.tdwg.org/conferences/2026/program/sessions-list-by-type/#ds19)
+
+- Parolini, G. (2026) Adopting Environmental Sustainability as a Strategy to Build Resilient Data Infrastructures in Biodiversity Science. Presented in the Symposium "Building Resilient Data Infrastructures for Biodiversity Science". TDWG 2026 (Oslo, 21-25 September 2026). 
+
+- Parolini, G. (2026) Building Resilient Data Infrastructures for Biodiversity Science. TDWG 2026 (Oslo, 21-25 September 2026). Session co-organiser. [https://www.tdwg.org/conferences/2026/program/sessions-list/#sym18](https://www.tdwg.org/conferences/2026/program/sessions-list/#sym18)
 
 - Parolini, G. (2026) Green IT in Research Software Engineering. deRSE26 - 6th Conference for Research Software Engineering in Germany (University of Stuttgart, 3-5 March 2026). Conference presentation DOI: [https://doi.org/10.5281/zenodo.18886537](https://doi.org/10.5281/zenodo.18886537)
 
@@ -14,6 +20,7 @@
 
 # Seminar talks
 
+- Parolini, G. (2026) Sustainability Goes Beyond Budgets. BiodiversiTea. Online seminar presentation: [https://www.nfdi4biodiversity.org/en/events/biodiversitea-22/](https://www.nfdi4biodiversity.org/en/events/biodiversitea-22/)
 
 - Parolini, G. (2026) Project Presentation. Treffen der Abteilung Forschung und Innovation, Zukunft der Sammlung, Museum für Naturkunde Berlin, May 2026.
 
